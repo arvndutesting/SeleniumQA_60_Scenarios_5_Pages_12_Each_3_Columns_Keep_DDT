@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f7fc">
+<title>Data-Driven Practice · SeleniumQA.in</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/data-driven.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html" aria-label="SeleniumQA.in home"><span class="brand-mark">S</span><span><b>SeleniumQA.in</b><small>LEARN · PRACTICE · AUTOMATE</small></span></a>
+<div class="header-pill"><i></i> 60 hands-on scenarios</div>
+<nav class="practice-nav" aria-label="Main navigation">
+<a class="practice-home-link" href="index.html">Home</a>
+<a href="forms.html">Scenarios</a>
+<a href="projects/banking.html">Banking Project</a>
+<a href="projects/ecommerce.html">E-Commerce Project</a>
+<a href="request-scenario.html">Request a Scenario</a></nav></div></header>
+
+<main class="dd-page dd-focused">
+<div class="learning-zone-steps" aria-label="Learning zone steps">
+  <span class="learning-zone-label">LEARNING ZONES</span>
+  <a href="forms.html" class=""><b>1</b><span>Forms</span></a>
+  <a href="alerts.html" class=""><b>2</b><span>Browser</span></a>
+  <a href="calendar.html" class=""><b>3</b><span>Widgets</span></a>
+  <a href="interactions.html" class=""><b>4</b><span>Actions</span></a>
+  <a href="data.html" class=""><b>5</b><span>Data</span></a>
+  <a href="data-driven.html" class="active"><b>6</b><span>Data Driven</span></a>
+</div>
+
+<section class="dd-page-heading">
+  <div><span class="dd-kicker">ZONE 06 · DATA-DRIVEN PRACTICE</span>
+  <h1>Work with <em>real form data</em></h1>
+  <p>Enter multiple records, see them appear in a table, and practise a complete registration form with realistic fields.</p></div>
+  <div class="dd-heading-badge"><strong>02</strong><span>Interactive scenarios</span></div>
+</section>
+
+<section class="dd-lab-card dd-record-scenario">
+  <div class="dd-card-head"><span class="dd-number">01</span><div><span class="dd-kicker">SCENARIO 1</span><h2>Enter details and display records in a table</h2><p>Fill the form on the left. Every valid submission is added as a new row in the table on the right.</p></div></div>
+  <div class="dd-record-layout">
+    <form id="recordForm" class="dd-form dd-entry-form">
+      <div class="dd-form-title"><strong>Add a new record</strong><span>All fields are required</span></div>
+      <label>Full name<input id="recordName" required maxlength="60" placeholder="e.g. Aria Stone"></label>
+      <label>Email address<input id="recordEmail" type="email" required placeholder="aria@example.test"></label>
+      <label>Role<select id="recordRole"><option>QA Tester</option><option>Automation Engineer</option><option>Developer</option><option>Business Analyst</option><option>Administrator</option></select></label>
+      <button type="submit">Add record to table <span>→</span></button>
+      <p class="dd-inline-feedback" id="recordFeedback" aria-live="polite">Your submitted records will appear in the table.</p>
+    </form>
+    <section class="dd-record-table-panel" aria-label="Submitted records">
+      <div class="dd-table-head"><div><strong>Submitted records</strong><small>Live table output</small></div><span class="dd-record-count" id="recordCount">0 records</span></div>
+      <div class="dd-table-wrap"><table class="dd-table"><thead><tr><th>#</th><th>Full name</th><th>Email</th><th>Role</th><th></th></tr></thead><tbody id="recordRows"><tr class="dd-empty"><td colspan="5">No records yet. Submit the form to add the first row.</td></tr></tbody></table></div>
+      <div class="dd-table-foot"><span>Table updates automatically after each submission.</span><button type="button" id="clearRecords" class="dd-clear-btn">Clear table</button></div>
+    </section>
+  </div>
+</section>
+
+<section class="dd-lab-card dd-registration-scenario">
+  <div class="dd-card-head"><span class="dd-number">02</span><div><span class="dd-kicker">SCENARIO 2</span><h2>Dummy user registration</h2><p>Complete a realistic registration form. The page validates the fields and displays the registered demo profile.</p></div></div>
+  <div class="dd-registration-layout">
+    <form id="registrationForm" class="dd-registration-form" novalidate>
+      <div class="dd-registration-grid">
+        <label>Full name<input id="regName" name="name" required placeholder="Enter your full name" autocomplete="name"></label>
+        <label>Email address<input id="regEmail" name="email" type="email" required placeholder="name@example.test" autocomplete="email"></label>
+        <label>Phone number<input id="regPhone" name="phone" type="tel" inputmode="numeric" maxlength="10" required placeholder="10-digit mobile number"></label>
+        <label>Date of birth<input id="regDob" name="dob" type="date" required></label>
+      </div>
+      <fieldset class="dd-gender-field"><legend>Gender</legend><div class="dd-choice-row">
+        <label class="dd-choice"><input type="radio" name="gender" value="Male" required><span>Male</span></label>
+        <label class="dd-choice"><input type="radio" name="gender" value="Female"><span>Female</span></label>
+      </div></fieldset>
+      <div class="dd-registration-grid">
+        <label>Password<input id="regPassword" name="password" type="password" minlength="8" required placeholder="Minimum 8 characters" autocomplete="new-password"></label>
+        <label>Confirm password<input id="regConfirm" name="confirmPassword" type="password" minlength="8" required placeholder="Re-enter password" autocomplete="new-password"></label>
+      </div>
+      <label class="dd-terms"><input id="regTerms" type="checkbox" required><span>I agree to the demo application's <a href="#registrationResult">terms and conditions</a>.</span></label>
+      <button class="dd-register-submit" type="submit">Create demo account <span>→</span></button>
+      <p class="dd-registration-feedback" id="registrationFeedback" aria-live="polite">This is a practice form. Do not enter real personal information or passwords.</p>
+    </form>
+    <aside class="dd-registration-preview">
+      <div class="dd-preview-top"><span class="dd-preview-icon">✓</span><span>REGISTRATION PREVIEW</span></div>
+      <h3>Your demo profile</h3>
+      <p>After successful validation, your submitted details will appear here.</p>
+      <div id="registrationResult" class="dd-registration-result">
+        <div class="dd-preview-placeholder"><span>◎</span><strong>Awaiting registration</strong><small>Complete the form to generate a demo profile.</small></div>
+      </div>
+      <div class="dd-safe-note">Demo only · Details stay in this page session and are not sent to a server.</div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="sqa-footer"><a class="brand" href="index.html"><span class="brand-mark">S</span><span><b>SeleniumQA.in</b><small>LEARN · PRACTICE · AUTOMATE</small></span></a><span>Zone 06 · Data-Driven Practice</span><a href="request-scenario.html">Suggest a scenario</a></footer>
+<script src="js/data-driven.js"></script>
+<script src="js/practice-nav.js"></script></body></html>

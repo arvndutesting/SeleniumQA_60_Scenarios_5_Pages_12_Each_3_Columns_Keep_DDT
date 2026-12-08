@@ -1,0 +1,1 @@
+(()=>{const input=document.getElementById('scenarioSearch');if(!input)return;input.addEventListener('input',()=>{const q=input.value.toLowerCase();document.querySelectorAll('.project-scenario').forEach(card=>card.hidden=!card.innerText.toLowerCase().includes(q))})})();

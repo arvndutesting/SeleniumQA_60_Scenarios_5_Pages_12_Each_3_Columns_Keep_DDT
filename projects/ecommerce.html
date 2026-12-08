@@ -1,0 +1,117 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Commerce Application | SeleniumQA.in</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../css/interactive-project.css">
+</head>
+
+<body class="interactive-page ecommerce">
+
+  <header class="ip-top">
+    <a class="ip-brand" href="../index.html">
+      <span class="ip-brand-mark">S</span>
+      <b>SeleniumQA.in</b>
+    </a>
+
+    <div>
+      <a href="../index.html">Home</a>
+      <a href="../forms.html">Scenarios</a>
+      <a href="banking.html">Banking Project</a>
+      <a href="ecommerce.html">E-Commerce Project</a>
+      <a href="../request-scenario.html">Request a Scenario</a>
+      <strong>Everyday Store · Demo Shopping</strong>
+    </div>
+  </header>
+
+  <nav class="store-nav" aria-label="Store navigation">
+
+    <div class="store-nav-links">
+      <button data-view="dashboard">Home</button>
+      <button data-view="products">Shop all</button>
+      <button data-view="address">Address</button>
+      <button data-view="orders">Orders</button>
+      <button data-view="reviews">Reviews</button>
+    </div>
+
+    <div class="store-nav-actions">
+
+      <button class="store-icon-link" data-view="wishlist" aria-label="Wishlist">
+        ♡ <span>Wishlist</span>
+        <b class="nav-count" id="storeWishCount">0</b>
+      </button>
+
+      <button class="store-icon-link store-cart-link" data-view="cart" aria-label="Shopping bag">
+        Bag <b class="nav-count" id="storeCartCount">0</b>
+      </button>
+
+      <button class="store-login-link" data-view="login">
+        Sign in
+      </button>
+
+      <button class="store-signup-link" data-view="register">
+        Create account
+      </button>
+
+      <button class="store-logout-link" data-view="logout" hidden>
+        Sign out
+      </button>
+
+    </div>
+  </nav>
+
+  <main class="ip-wrap">
+    <section class="ip-app">
+
+      <section class="ip-main">
+
+        <div class="ip-apphead">
+          <div>
+            <small>INTERACTIVE PRACTICE ENVIRONMENT</small>
+            <h2 id="viewTitle">Welcome to the store</h2>
+            <p id="viewHint">Explore the collection and build your shopping bag.</p>
+          </div>
+
+          <span class="ip-user" id="userBadge">GUEST</span>
+        </div>
+
+        <div id="appContent" class="ip-content"></div>
+
+        <div id="toast" class="ip-toast" role="status"></div>
+
+      </section>
+
+    </section>
+  </main>
+
+  <footer class="ip-footer">
+
+    <a class="ip-brand" href="../index.html">
+      <span class="ip-brand-mark">S</span>
+      <b>SeleniumQA.in</b>
+    </a>
+
+    <span>LEARN · PRACTICE · AUTOMATE</span>
+
+    <a href="../index.html">Back to homepage</a>
+
+  </footer>
+
+  <script>
+    window.SQA_PROJECT = "ecommerce";
+  </script>
+
+  <!-- Supabase library -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- SeleniumQA Supabase configuration -->
+  <script src="../js/supabase-client.js"></script>
+
+  <!-- Existing E-Commerce application -->
+  <script src="../js/interactive-project.js"></script>
+
+</body>
+</html>
